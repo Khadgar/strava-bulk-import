@@ -1,0 +1,38 @@
+# Dependencies
+node_modules/
+
+# Build output
+dist/
+coverage/
+
+# Environment & secrets
+.env
+.env.local
+.env.*.local
+
+# Strava CLI runtime data (tokens, state, logs)
+.strava-bulk-import/
+
+# Import run artifacts (contain local file paths + real Strava activity/upload IDs)
+state.json
+state*.json
+*.checksums.json
+upload_log.csv
+upload_log*.csv
+*.sqlite
+*.sqlite-wal
+*.sqlite-shm
+example/
+json/
+tcx/
+
+# Logs
+*.log
+logs/
+
+# OS / editor
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
